@@ -1,0 +1,36 @@
+{
+  "generated_utc": "2026-12-05T18:16:39Z",
+  "total_detections": 134,
+  "vegetation_fire_detections": 134,
+  "day_range": 1,
+  "bbox": [
+    -124.48,
+    32.53,
+    -114.13,
+    42.01
+  ],
+  "sources": {
+    "VIIRS_SNPP_NRT": {
+      "ok": true,
+      "rows": 0
+    },
+    "VIIRS_NOAA20_NRT": {
+      "ok": true,
+      "rows": 60
+    },
+    "VIIRS_NOAA21_NRT": {
+      "ok": true,
+      "rows": 74
+    },
+    "MODIS_NRT": {
+      "ok": true,
+      "rows": 0
+    }
+  },
+  "confidence_mix": {
+    "nominal": 134
+  },
+  "latest_detection_utc": "2026-12-05T10:47:00Z",
+  "data_is_unverified": true,
+  "not_an_official_source": true
+}
